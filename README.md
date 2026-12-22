@@ -4,46 +4,64 @@
 Investigador independiente, San José, Costa Rica · ORCID [0009-0002-3837-7543](https://orcid.org/0009-0002-3837-7543) · [LinkedIn](https://www.linkedin.com/in/fedemaya)  
 Sitio / website: [https://federicomaya.com](https://federicomaya.com) · [Publicaciones / Publications](https://federicomaya.com/publications.html)
 
-Estado actual al 18 dic 2026 / Current status as of 18 Dec 2026. Versión machine-readable: [`latest.json`](latest.json).
+Estado actual al 22 dic 2026 / Current status as of 22 Dec 2026. Versión machine-readable: [`latest.json`](latest.json).
 
-## Edición vigente / Current edition: FMET v.51
+## Edición vigente / Current edition: FMET v.54
 
-El 18 de diciembre de 2026 publiqué **FMET v.51** ([10.5281/zenodo.25397516](https://doi.org/10.5281/zenodo.25397516); licencia CC BY-NC-ND 4.0), nueva versión de v.50 ([10.5281/zenodo.25268274](https://doi.org/10.5281/zenodo.25268274)) dentro del concepto [10.5281/zenodo.18663868](https://doi.org/10.5281/zenodo.18663868).
+El 22 de diciembre de 2026 publiqué **FMET v.54** ([10.5281/zenodo.25543495](https://doi.org/10.5281/zenodo.25543495); licencia CC BY-NC-ND 4.0), nueva versión de **FMET v.53** ([10.5281/zenodo.25508482](https://doi.org/10.5281/zenodo.25508482), 21 dic 2026) dentro del concepto [10.5281/zenodo.18663868](https://doi.org/10.5281/zenodo.18663868). La v.54 extiende la v.53 y se conecta directamente con **RENASCENT-Q Theory v.56** ([10.5281/zenodo.25472053](https://doi.org/10.5281/zenodo.25472053), 20 dic 2026) a través de cinco campañas experimentales certificadas de forma independiente (V54-1…V54-5).
 
-On 18 December 2026 I published **FMET v.51** ([10.5281/zenodo.25397516](https://doi.org/10.5281/zenodo.25397516); CC BY-NC-ND 4.0), the new version of v.50 ([10.5281/zenodo.25268274](https://doi.org/10.5281/zenodo.25268274)) within concept [10.5281/zenodo.18663868](https://doi.org/10.5281/zenodo.18663868).
+On 22 December 2026 I published **FMET v.54** ([10.5281/zenodo.25543495](https://doi.org/10.5281/zenodo.25543495); CC BY-NC-ND 4.0), the new version of **FMET v.53** ([10.5281/zenodo.25508482](https://doi.org/10.5281/zenodo.25508482), 21 Dec 2026) within concept [10.5281/zenodo.18663868](https://doi.org/10.5281/zenodo.18663868). v.54 extends v.53 and connects directly with **RENASCENT-Q Theory v.56** ([10.5281/zenodo.25472053](https://doi.org/10.5281/zenodo.25472053), 20 Dec 2026) across five independently certified experimental campaigns (V54-1…V54-5).
 
-- **Lean 4.24.0 Pure-Core [D, LEAN]:** 40 módulos y 853/853 declaraciones verificadas con estrictamente 0 axiomas / 40 modules and 853/853 declarations verified at strictly 0 axioms. Módulos 36–40 / Modules 36–40: `MSTSchurDomainInduction`, `TwoBandIRUVTailReduction`, `CrossCouplingNEPMayaGemini`, `Turing2MBlockStitching`, `MayaGeminiAlgorithmsVerified`.
-- **Libro público de sellos / Public ledger:** 832/832 entradas verificadas / verified entries (`FM-PUB-000001..FM-PUB-000832`); cabeza de cadena / chain head `fc228cb6d2d398da5d9aa79a12245352e189456e2c5614a05062b396d3bda34f`.
-- **Algoritmos Duales Maya–Gemini (1D–12D) / Maya–Gemini Dual Algorithms (1D–12D):** suplemento complementario y código Python 3 / companion supplement and Python 3 code.
-  - Algoritmo I / Algorithm I: predictor primo→cero con corrección de curvatura / curvature-corrected prime-to-zero predictor.
-  - Algoritmo II / Algorithm II: correlador multiplicativo no compensable / non-compensable multiplicative correlator `C_k >= 0.75`, sellado en / sealed at `FM-PUB-000821..000822`, con / with certified `F1 = 1.0000` de 1D a 12D / across 1D–12D.
-  - Algoritmo III / Algorithm III: diagnóstico precursor MG-XC / MG-XC precursor diagnostic.
-- **Certificación Arb / Arb certification [D, CA]:** certificación Arb de los primeros 2.000.000 de ceros / Arb certification of the first 2,000,000 zeros; certificación de Turing/Trudgian bilateral 100 % sin tablas en n = 2.000.000 y en la franja aislada del cero n.º 100.000.000 / 100% table-free two-sided Turing/Trudgian certification at n = 2,000,000 and on the isolated strip of the 100,000,000th zero; 9/9 saltos SPD del collar de Schur / 9/9 Schur-collar SPD jumps; fallo SPD del contraejemplo de Davenport–Heilbronn en q ≥ 11 / Davenport–Heilbronn counterexample SPD failure at q ≥ 11.
-- **Límite epistémico / Epistemic boundary:** la cota uniforme del continuo (E-IR) y la hipótesis de Riemann global quedan explícitamente aisladas como **[OPEN]** / the uniform continuum bound (E-IR) and the global Riemann Hypothesis remain explicitly isolated as **[OPEN]**.
+- **Lean 4.24.0 Pure-Core [D, LEAN]:** 53 módulos y 1,122/1,122 declaraciones públicas verificadas con estrictamente 0 axiomas, auditoría 4/4 multi-kernel / 53 modules and 1,122/1,122 public declarations verified at strictly 0 axioms, 4/4 multi-kernel audit. El módulo 53, `SelfAdjointWeilGramDarbouxCore.lean`, añade 22 teoremas públicos (V54_01..V54_22) / Module 53 adds 22 public theorems. Progresión / progression: v.52, 51 módulos / 1,079 declaraciones; v.53, 52 módulos / 1,100 declaraciones; v.54, 53 módulos / 1,122 declaraciones.
+- **Factorización de Darboux de cuarto orden y selección de paridad / Fourth-order Darboux factorization and parity selection [D / D, LEAN]:** factorización completa en cuatro pasos L₄ = Q₁Q₂Q₃Q₄ del operador radial sin reflexión H_geom, traza exacta de Gelfand–Dikii, y el Teorema de Selección de Paridad / complete four-step factorization of the reflectionless radial operator H_geom, the exact Gelfand–Dikii trace, and the Parity Selection Theorem.
+- **Cono impar constructivo / Constructive odd cone (V54-1, V54-3):** reduce el cruce finito de DL1a a X* = 50 y espectroscopia de primos gemelos sin polo / lowers the finite DL1a crossing to X* = 50, with pole-free twin-prime spectroscopy.
+- **Reconstrucción ciega de grado 2 / Degree-2 blind reconstruction (V54-2):** cotas certificadas a posteriori del Algoritmo I y reconstrucción ciega sub-nanométrica de ceros de grado 2 hasta n = 500.000.000 / certified a posteriori Algorithm I bounds and sub-nanoscale degree-2 blind zero reconstruction up to n = 500,000,000.
+- **Tubo contractivo MRSM y puente de dos hosts / MRSM contractive tube and two-host bridge (V54-4);** operadores de Weil–Gram autoadjuntos hasta n = 500.000.120 / self-adjoint Weil–Gram operators up to n = 500,000,120 (V54-5) [D, CA].
+- **Libro público de sellos / Public ledger:** tramo v.54 / v.54 span `FM-PUB-000915..FM-PUB-000943`; 943/943 verificados / verified.
+- **Límite epistémico / Epistemic boundary:** las cotas analíticas incondicionales de cruce que alimentan DL1a y la hipótesis de Riemann global permanecen **[OPEN]** / the unconditional analytic crossing bounds feeding DL1a and the global Riemann Hypothesis remain **[OPEN]**.
 
-Artefactos v.51 en GitHub / v.51 artifacts on GitHub: [`v51/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51) · [release v.51](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.51). Los artefactos históricos de v.47 se conservan sin cambios en [`v47/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v47). / The historical v.47 artifacts are preserved unchanged in [`v47/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v47).
+## Edición anterior / Previous edition: FMET v.53
+
+El 21 de diciembre de 2026 publiqué **FMET v.53** ([10.5281/zenodo.25508482](https://doi.org/10.5281/zenodo.25508482)), que ejecuta la hoja de ruta conjunta que enlaza FMET v.52 y RENASCENT-Q Theory v.56: núcleo de Weil impar exacto Φ₁ de H_geom, extensión de Selberg de grado 2 y aritmética áurea ℤ₅, maduración completa sobre 2.001.052 ceros, Algoritmos de Atractor Espectral Maya–Gemini, y el módulo 52, que lleva la biblioteca a **52 módulos y 1,100/1,100 declaraciones públicas a 0 axiomas** con auditoría 4/4 multi-kernel.
+
+On 21 December 2026 I published **FMET v.53** ([10.5281/zenodo.25508482](https://doi.org/10.5281/zenodo.25508482)), which executes the joint roadmap linking FMET v.52 and RENASCENT-Q Theory v.56: the exact odd H_geom Weil kernel Φ₁, the degree-2 Selberg extension and golden ℤ₅ arithmetic, full maturation across 2,001,052 zeros, the Maya–Gemini Spectral Attractor Algorithms, and Module 52, bringing the library to **52 modules and 1,100/1,100 public declarations at 0 axioms** with a 4/4 multi-kernel audit.
+
+## RENASCENT-Q Theory v.56
+
+El 20 de diciembre de 2026 publiqué **RENASCENT-Q Theory v.56** ([10.5281/zenodo.25472053](https://doi.org/10.5281/zenodo.25472053)), nueva versión de v.55 ([10.5281/zenodo.25030747](https://doi.org/10.5281/zenodo.25030747)): arquitectura unificada 12D espectral-geométrica sobre L(5;1,1,1) × S², el generador maestro H_geom y su dualidad confinante de doble hoja, fronteras finitas como condición de existencia, corredores bilaterales operativos de viabilidad en hosts cuánticos abiertos (RQ56-1…RQ56-4, línea base canónica Reboot) y **12 módulos Lean 4.24.0 con 264/264 teoremas públicos a estrictamente 0 axiomas** [D, LEAN].
+
+On 20 December 2026 I published **RENASCENT-Q Theory v.56** ([10.5281/zenodo.25472053](https://doi.org/10.5281/zenodo.25472053)), the new version of v.55: a unified 12D spectral-geometric architecture on L(5;1,1,1) × S², the master generator H_geom and its dual-sheet confining duality, finite boundaries as a condition of existence, operational bilateral viability corridors in open quantum hosts (RQ56-1…RQ56-4, canonical Reboot baseline), and **12 Lean 4.24.0 modules with 264/264 public theorems at strictly 0 axioms** [D, LEAN].
+
+## Métricas de Zenodo / Zenodo metrics
+
+Al 22 dic 2026, el conjunto de mis depósitos en Zenodo suma **7.781 visualizaciones** y **4.201 descargas**, acumuladas por cada línea de trabajo (las versiones sucesivas de una misma línea se cuentan una sola vez).  
+As of 22 Dec 2026, my Zenodo deposits as a whole total **7,781 views** and **4,201 downloads**, accumulated per line of work (successive versions of the same line are counted only once).
 
 ## Ediciones vigentes / Current editions (diciembre de 2026)
 
-Verificadas en Zenodo el 18 dic 2026 / Verified on Zenodo on 18 Dec 2026.
+Verificadas en Zenodo el 22 dic 2026 / Verified on Zenodo on 22 Dec 2026.
 
-- **The Federico Maya Eternity Theorem (FMET) v.51** — [10.5281/zenodo.25397516](https://doi.org/10.5281/zenodo.25397516) (18 dic 2026 / 2026-12-18). Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868).
-- **RENASCENT-Q Theory v.55** — [10.5281/zenodo.25030747](https://doi.org/10.5281/zenodo.25030747) (9 dic 2026 / 2026-12-09). Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551).
+- **The Federico Maya Eternity Theorem (FMET) v.54** — [10.5281/zenodo.25543495](https://doi.org/10.5281/zenodo.25543495) (22 dic 2026 / 2026-12-22). Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868).
+- **The Federico Maya Eternity Theorem (FMET) v.53** — [10.5281/zenodo.25508482](https://doi.org/10.5281/zenodo.25508482) (21 dic 2026 / 2026-12-21). Previous edition of the FMET line.
+- **RENASCENT-Q Theory v.56** — [10.5281/zenodo.25472053](https://doi.org/10.5281/zenodo.25472053) (20 dic 2026 / 2026-12-20). Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551).
 - **RENASCENT-Q Theory v.55 Extension** — [10.5281/zenodo.25111207](https://doi.org/10.5281/zenodo.25111207) (11 dic 2026 / 2026-12-11). Extension of RENASCENT-Q Theory v.55.
 - **The Federico Maya Eternal Information Formula, v.11** — [10.5281/zenodo.23174809](https://doi.org/10.5281/zenodo.23174809) (5 oct 2026 / 2026-10-05).
 - **Maya Spectral Theory, v.3** — [10.5281/zenodo.23173831](https://doi.org/10.5281/zenodo.23173831) (5 oct 2026 / 2026-10-05).
 - **Maya Theorems, v.6, with the amendment** — [10.5281/zenodo.23172977](https://doi.org/10.5281/zenodo.23172977) (5 oct 2026 / 2026-10-05).
 
+Artefactos anteriores del FMET en GitHub / Earlier FMET artifacts on GitHub: [`v52/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52), [`v51/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51) y [`v47/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v47), conservados sin cambios / preserved unchanged.
+
 ## Lean
 
-- **FMET v.51 Lean 4.24.0 Pure-Core:** 40 módulos, 853/853 declaraciones, 0 axiomas [D, LEAN].
-- Lean verifica el libro algebraico, algorítmico y deductivo; Arb certifica dominios finitos. Lean no prueba la cota uniforme del continuo (E-IR) para todo a → ∞ ni la hipótesis de Riemann global, que permanecen [OPEN].  
-  Lean verifies the algebraic, algorithmic and deductive book; Arb certifies finite domains. Lean does not prove the uniform continuum bound (E-IR) for all a → ∞ nor the global Riemann Hypothesis, which remain [OPEN].
+- **FMET v.54 Lean 4.24.0 Pure-Core:** 53 módulos, 1,122/1,122 declaraciones públicas, 0 axiomas, auditoría 4/4 multi-kernel [D, LEAN].
+- **RENASCENT-Q Theory v.56 Lean 4.24.0 Pure-Core:** 12 módulos, 264/264 teoremas públicos, 0 axiomas [D, LEAN].
+- Lean verifica el libro algebraico, algorítmico y deductivo; Arb certifica dominios finitos. Lean no prueba las cotas analíticas incondicionales de cruce que alimentan DL1a ni la hipótesis de Riemann global, que permanecen [OPEN].  
+  Lean verifies the algebraic, algorithmic and deductive book; Arb certifies finite domains. Lean does not prove the unconditional analytic crossing bounds feeding DL1a nor the global Riemann Hypothesis, which remain [OPEN].
 
 ## Límite abierto / Open boundary
 
-La cota uniforme del continuo (E-IR) y la hipótesis de Riemann global permanecen **[OPEN]**.  
-The uniform continuum bound (E-IR) and the global Riemann Hypothesis remain **[OPEN]**.
+Las cotas analíticas incondicionales de cruce que alimentan DL1a, la cota uniforme del continuo (E-IR) y la hipótesis de Riemann global permanecen **[OPEN]**.  
+The unconditional analytic crossing bounds feeding DL1a, the uniform continuum bound (E-IR) and the global Riemann Hypothesis remain **[OPEN]**.
 
 En el texto vigente se habla de **quinta influencia / fifth influence**, no de una «fuerza».  
 The current wording is **quinta influencia / fifth influence**, not a «force».
@@ -54,9 +72,9 @@ Intellectual Property: The derived technology using the author's theorem and the
 
 ## Repositorios de GitHub / GitHub repositories
 
-Los repositorios públicos de [FEDERICO-MAYA](https://github.com/FEDERICO-MAYA) son este perfil, [federicomaya.com](https://github.com/FEDERICO-MAYA/federicomaya.com), el repositorio de FMET (artefactos vigentes en [`v51/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51)) y [RENASCENT-Q](https://github.com/FEDERICO-MAYA/RENASCENT-Q). Los repositorios históricos anteriores se conservan como respaldo privado. Para el estado actual, usa este README, [`latest.json`](latest.json) o [federicomaya.com/publications.html](https://federicomaya.com/publications.html).
+Los repositorios públicos de [FEDERICO-MAYA](https://github.com/FEDERICO-MAYA) son este perfil, [federicomaya.com](https://github.com/FEDERICO-MAYA/federicomaya.com), el [repositorio de FMET](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26) (artefactos anteriores en [`v52/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52)) y [RENASCENT-Q](https://github.com/FEDERICO-MAYA/RENASCENT-Q) (artefactos de v.56 en [`v56/`](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v56)). Los repositorios históricos anteriores se conservan como respaldo privado. Para el estado actual, usa este README, [`latest.json`](latest.json) o [federicomaya.com/publications.html](https://federicomaya.com/publications.html).
 
-The public repositories under [FEDERICO-MAYA](https://github.com/FEDERICO-MAYA) are this profile, [federicomaya.com](https://github.com/FEDERICO-MAYA/federicomaya.com), the FMET repository (current artifacts in [`v51/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51)) and [RENASCENT-Q](https://github.com/FEDERICO-MAYA/RENASCENT-Q). Earlier historical repositories are kept as a private backup. For the current state, use this README, [`latest.json`](latest.json), or [federicomaya.com/publications.html](https://federicomaya.com/publications.html).
+The public repositories under [FEDERICO-MAYA](https://github.com/FEDERICO-MAYA) are this profile, [federicomaya.com](https://github.com/FEDERICO-MAYA/federicomaya.com), the [FMET repository](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26) (earlier artifacts in [`v52/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52)) and [RENASCENT-Q](https://github.com/FEDERICO-MAYA/RENASCENT-Q) (v.56 artifacts in [`v56/`](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v56)). Earlier historical repositories are kept as a private backup. For the current state, use this README, [`latest.json`](latest.json), or [federicomaya.com/publications.html](https://federicomaya.com/publications.html).
 
 ---
 
