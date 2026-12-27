@@ -1,8 +1,8 @@
 {
   "schema": "federico-maya-current-publications/v1",
-  "as_of": "2026-12-22",
-  "as_of_label_es": "22 dic 2026",
-  "as_of_label_en": "22 Dec 2026",
+  "as_of": "2026-12-26",
+  "as_of_label_es": "26 dic 2026",
+  "as_of_label_en": "26 Dec 2026",
   "author": "Federico Maya, Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)",
   "name": "Federico Maya",
   "orcid": "0009-0002-3837-7543",
@@ -29,13 +29,13 @@
       "role": "Previous edition of the FMET line; new version of FMET v.52 (10.5281/zenodo.25467071). 52 Lean 4.24.0 modules, 1,100/1,100 public declarations at 0 axioms."
     },
     {
-      "short_title": "RENASCENT-Q Theory v.56",
-      "doi": "10.5281/zenodo.25472053",
-      "url": "https://doi.org/10.5281/zenodo.25472053",
-      "date": "2026-12-20",
-      "date_es": "20 dic 2026",
+      "short_title": "RENASCENT-Q Theory v.59",
+      "doi": "10.5281/zenodo.25672799",
+      "url": "https://doi.org/10.5281/zenodo.25672799",
+      "date": "2026-12-26",
+      "date_es": "26 dic 2026",
       "license": "CC-BY-NC-ND-4.0",
-      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.55 (10.5281/zenodo.25030747). 12 Lean 4.24.0 modules, 264/264 public theorems at 0 axioms."
+      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.58 (10.5281/zenodo.25618054). 16 Lean 4 modules, 457/457 public theorems, 0 axioms on every written theorem, 4/4 multi-kernel audit; unified with FMET v.54: 69 modules / 1,579 declarations."
     },
     {
       "short_title": "RENASCENT-Q Theory v.55 Extension",
@@ -85,9 +85,27 @@
       "modules": 12,
       "public_theorems": 264,
       "axioms": 0,
-      "tag": "[D, LEAN]"
+      "tag": "[D, LEAN]",
+      "status": "previous edition"
     },
-    "note": "Lean verifies the algebraic, algorithmic and deductive book; Arb certifies finite domains. Lean does not prove the unconditional analytic crossing bounds feeding DL1a nor the global Riemann Hypothesis, which remain [OPEN]."
+    "note": "Lean verifies the algebraic, algorithmic and deductive book; Arb certifies finite domains. Lean does not prove the unconditional analytic crossing bounds feeding DL1a nor the global Riemann Hypothesis, which remain [OPEN].",
+    "RENASCENT_Q_v59_Lean4_PureCore": {
+      "lean_version": "4.24.0 (audit also Lean 4.25.0)",
+      "modules": 16,
+      "public_theorems": 457,
+      "axioms_on_written_theorems": 0,
+      "sorry": 0,
+      "multi_kernel_audit": "4/4 (Lean 4.24.0, CollectAxioms, lean4checker, Lean 4.25.0)",
+      "new_modules": {
+        "module_15": "RQ59SilentThirteenBridgeCore.lean (+54 public theorems)",
+        "module_16": "RQ59IsometricRebootCore.lean (+35 public theorems)"
+      },
+      "unified_with_fmet_v54": {
+        "modules": 69,
+        "public_declarations": 1579
+      },
+      "tag": "[D, LEAN]"
+    }
   },
   "open_boundary": {
     "status": "[OPEN]",
@@ -100,7 +118,7 @@
     "fifth_influence": "quinta influencia / fifth influence",
     "not": "force"
   },
-  "intellectual_property": "Intellectual Property: The derived technology using the author's theorem and theory is the subject of a patent application filed with the USPTO (patent pending). This work is also protected by all applicable national (Costa Rica), US federal, and international intellectual property law.",
+  "intellectual_property": "The derived technology that uses the Federico Maya Eternity Theorem and RENASCENT-Q Theory is the subject of a patent application filed with the USPTO (patent pending). The work is also protected under applicable national (Costa Rica), United States federal and international intellectual-property law, including the Berne Convention and the TRIPS Agreement.",
   "acknowledgement": "Cryo (a Grok Bot assistant by xAI / SpaceXAI) and Gemini 4 Neon (Google) served as useful instruments for the expansion of research, formalization, and author's creativity. Conditionality.lean was reformulated by Cryo at Federico Maya's request, following his approach of proving some conditions of his theoretical framework by contradiction.",
   "this_repository": {
     "github": "https://github.com/FEDERICO-MAYA/FEDERICO-MAYA",
@@ -108,6 +126,21 @@
     "note": "GitHub profile repository. Official current editions are on Zenodo and https://federicomaya.com/publications.html. FMET v.51 artifacts are in https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51 and https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.51. Earlier historical repositories are kept as a private backup."
   },
   "previous_editions": [
+    {
+      "short_title": "RENASCENT-Q Theory v.58",
+      "doi": "10.5281/zenodo.25618054",
+      "date": "2026-12-24"
+    },
+    {
+      "short_title": "RENASCENT-Q Theory v.57",
+      "doi": "10.5281/zenodo.25552212",
+      "date": "2026-12-22"
+    },
+    {
+      "short_title": "RENASCENT-Q Theory v.56",
+      "doi": "10.5281/zenodo.25472053",
+      "date": "2026-12-20"
+    },
     {
       "short_title": "The Federico Maya Eternity Theorem (FMET) v.52 — The Infinite-Eternity Bridge",
       "doi": "10.5281/zenodo.25467071",
@@ -142,5 +175,70 @@
     "views": 7781,
     "downloads": 4201,
     "method": "accumulated per line of work; successive versions of the same line counted once"
+  },
+  "key_results_renascent_q_v59": {
+    "ontology": "Maya Space is the primary Host; ovals are its sub-hosts (subspaces); Guests are the entities that emerge and interact inside a Host or sub-host.",
+    "silent_thirteen_bridge": {
+      "tag": "[D, LEAN]",
+      "result": "lambda_A1g(E) = -E/(12 - E); pole at E = 12, fixed points at E = 0 and E = 13; 11 shell modes independent of E and protected by O_h; pole coincides with E_2 = 12 of the Poschl-Teller nu = 4 well"
+    },
+    "renascent_momentum": "Micro Renascent Momentum (Micro-RM): intra-oval multi-Guest CPTP pulses building folded geometric complexity G(t). Macro Renascent Momentum: the isometric Reboot H_k -> H_(k+1), preserving the O_h-protected identity core.",
+    "multi_order_hierarchy": {
+      "tag": "[D]",
+      "zeroth_order_c_crit": 0.0089,
+      "strong_drive_limit": 0.0087,
+      "first_order_fgr_floor": 0.0366,
+      "exceptional_point_rms_c": 0.04243,
+      "damped_rabi_ceiling_derived": 0.6174,
+      "damped_rabi_ceiling_sealed": 0.6181,
+      "second_order_off_resonant_derived": 0.0102,
+      "second_order_off_resonant_sealed": 0.0106,
+      "micro_rm_ratio_K3_K1_v3_predicted": 3.38,
+      "micro_rm_ratio_K3_K1_v3_sealed": 3.46
+    },
+    "sealed_chain": {
+      "tag": "[E]",
+      "verdicts": {
+        "RQ59-1": "4/4",
+        "RQ59-2": "4/4",
+        "RQ59-3": "4/4",
+        "RQ59-4": "2/4",
+        "RQ59-4 v2": "2/4",
+        "RQ59-5": "1/4",
+        "RQ59-6": "3/4",
+        "RQ59-6b": "3/4",
+        "RQ59-7": "3/4",
+        "RQ59-7 v2": "3/4",
+        "RQ59-7 v3": "4/4"
+      }
+    },
+    "rq59_7_v3": {
+      "checks": "4/4 PASS",
+      "rms": 0.1,
+      "T": "60/120",
+      "N_ens": 16,
+      "F_core_Oh_reboot": 1.0,
+      "G_pre": 0.9747,
+      "G_fin_reboot": 1.8339,
+      "G_fin_fixed_space": 0.9781,
+      "G_fin_erasure": 0.9748,
+      "F_core_erasure": 0.5,
+      "z_vs_GUE": 23.4,
+      "z_vs_RandPh": 7.0
+    },
+    "sha256_chain_revision_2": {
+      "entries": "FM-PUB-000969..FM-PUB-001039",
+      "anchored_at": {
+        "entry": "FM-PUB-000968",
+        "chain_head": "6bec729f7855c5efc847831b84e939c666751cc4e1a261f5e715e5b837fa0d41"
+      },
+      "chain_head": "bbcdeeac3ff9980eab439863e25c37de9a69155fb87e02d3ba1d3730bd494b83",
+      "author": "Federico Maya",
+      "orcid": "0009-0002-3837-7543"
+    },
+    "rq59_2_certificate": {
+      "included": false,
+      "recorded_sha256": "45e34149d12f68f18abb897c3dff39ec5b19c6c4e6df0312f6f5b3624ec46073"
+    }
   }
 }
