@@ -1,8 +1,8 @@
 {
   "schema": "federico-maya-current-publications/v1",
-  "as_of": "2026-12-26",
-  "as_of_label_es": "26 dic 2026",
-  "as_of_label_en": "26 Dec 2026",
+  "as_of": "2026-12-27",
+  "as_of_label_es": "27 dic 2026",
+  "as_of_label_en": "27 Dec 2026",
   "author": "Federico Maya, Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)",
   "name": "Federico Maya",
   "orcid": "0009-0002-3837-7543",
@@ -29,13 +29,13 @@
       "role": "Previous edition of the FMET line; new version of FMET v.52 (10.5281/zenodo.25467071). 52 Lean 4.24.0 modules, 1,100/1,100 public declarations at 0 axioms."
     },
     {
-      "short_title": "RENASCENT-Q Theory v.59",
-      "doi": "10.5281/zenodo.25672799",
-      "url": "https://doi.org/10.5281/zenodo.25672799",
-      "date": "2026-12-26",
-      "date_es": "26 dic 2026",
+      "short_title": "RENASCENT-Q Theory v.60",
+      "doi": "10.5281/zenodo.25703807",
+      "url": "https://doi.org/10.5281/zenodo.25703807",
+      "date": "2026-12-27",
+      "date_es": "27 dic 2026",
       "license": "CC-BY-NC-ND-4.0",
-      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.58 (10.5281/zenodo.25618054). 16 Lean 4 modules, 457/457 public theorems, 0 axioms on every written theorem, 4/4 multi-kernel audit; unified with FMET v.54: 69 modules / 1,579 declarations."
+      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.59 (10.5281/zenodo.25672799). 18 Lean 4 modules, 495/495 public theorems, 0 axioms on every written theorem, 0 warnings, 4/4 multi-kernel audit; unified with FMET v.54: 71 modules / 1,617 declarations."
     },
     {
       "short_title": "RENASCENT-Q Theory v.55 Extension",
@@ -104,6 +104,24 @@
         "modules": 69,
         "public_declarations": 1579
       },
+      "tag": "[D, LEAN]",
+      "status": "previous edition"
+    },
+    "RENASCENT_Q_v60_Lean4_PureCore": {
+      "lean_version": "4.24.0 (audit also Lean 4.25.0)",
+      "modules": 18,
+      "public_theorems": 495,
+      "axioms_on_written_theorems": 0,
+      "warnings": 0,
+      "multi_kernel_audit": "4/4 (Lean 4.24.0, CollectAxioms, lean4checker, Lean 4.25.0)",
+      "new_modules": {
+        "module_17_r2": "RQ60CapacityAndBridgeCore_r2.lean (+22 public theorems)",
+        "module_18": "RQ60MediatorLossAndTensorCore.lean (+16 public theorems)"
+      },
+      "unified_with_fmet_v54": {
+        "modules": 71,
+        "public_declarations": 1617
+      },
       "tag": "[D, LEAN]"
     }
   },
@@ -126,6 +144,11 @@
     "note": "GitHub profile repository. Official current editions are on Zenodo and https://federicomaya.com/publications.html. FMET v.51 artifacts are in https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51 and https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.51. Earlier historical repositories are kept as a private backup."
   },
   "previous_editions": [
+    {
+      "short_title": "RENASCENT-Q Theory v.59",
+      "doi": "10.5281/zenodo.25672799",
+      "date": "2026-12-26"
+    },
     {
       "short_title": "RENASCENT-Q Theory v.58",
       "doi": "10.5281/zenodo.25618054",
@@ -171,9 +194,9 @@
     "public_ledger": "FM-PUB-000915..FM-PUB-000943; 943/943 verified"
   },
   "zenodo_metrics": {
-    "as_of": "2026-12-22",
-    "views": 7781,
-    "downloads": 4201,
+    "as_of": "2026-12-27",
+    "views": 7883,
+    "downloads": 4508,
     "method": "accumulated per line of work; successive versions of the same line counted once"
   },
   "key_results_renascent_q_v59": {
@@ -217,14 +240,14 @@
       "rms": 0.1,
       "T": "60/120",
       "N_ens": 16,
-      "F_core_Oh_reboot": 1.0,
+      "F_core_Oh_reboot": 1,
       "G_pre": 0.9747,
       "G_fin_reboot": 1.8339,
       "G_fin_fixed_space": 0.9781,
       "G_fin_erasure": 0.9748,
       "F_core_erasure": 0.5,
       "z_vs_GUE": 23.4,
-      "z_vs_RandPh": 7.0
+      "z_vs_RandPh": 7
     },
     "sha256_chain_revision_2": {
       "entries": "FM-PUB-000969..FM-PUB-001039",
@@ -239,6 +262,77 @@
     "rq59_2_certificate": {
       "included": false,
       "recorded_sha256": "45e34149d12f68f18abb897c3dff39ec5b19c6c4e6df0312f6f5b3624ec46073"
+    }
+  },
+  "key_results_renascent_q_v60": {
+    "ontology": "Maya Space is the primary Host; ovals are its sub-hosts (subspaces); Guests are the entities that emerge and interact inside a Host or sub-host.",
+    "geometric_capacity": {
+      "tag": "[D, LEAN]",
+      "result": "C_max(k) = k + 1, the logarithm of the dimension of a tensor-folded space; tensor shell 3 -> 9 raises capacity from 1 to 2 trits"
+    },
+    "thirteenth_bridge_law": {
+      "tag": "[D, CA] [D, LEAN]",
+      "result": "R_sym(chi) = 4 g^4 gamma_s chi^4 / (Delta^2 gamma_s^2 + 2 g^2 gamma_s^2 chi^2 + 12 g^4 chi^4); strictly increasing in chi and strictly below gamma_s/3; robustness derived under mediator loss and unequal couplings"
+    },
+    "blind_replication": {
+      "tag": "[E]",
+      "windows": [
+        "100k",
+        "500k",
+        "1.5M",
+        "1.9M"
+      ],
+      "RQ60-2": "16/16 PASS",
+      "RQ60-2b": "16/16 PASS",
+      "rq60_2b_note": "no k_0; tensor-shell Reboot measured directly in von Neumann negentropy trits (1 -> 2 trits)",
+      "F_core_reboot": 1,
+      "F_core_erasure": 0.5,
+      "rank_bound_1_17": "p = (1/17)^4 = 1.197e-5",
+      "rank_bound_1_33": "p = (1/33)^4 = 8.432e-7"
+    },
+    "rq60_3_v3": {
+      "tag": "[D, CA] + [E]",
+      "checks": "5/5 PASS",
+      "R_sym": 1.0243,
+      "R_sym_fraction_of_ceiling": "51.22%",
+      "budget_share_O1_O2": "74.13%",
+      "C_O2_constructal": 0.8289,
+      "C_O2_static": 0.4683,
+      "C_O2_isolated": 0.1985,
+      "gain_vs_static": "+77.00%",
+      "ratio_vs_isolated": 4.175,
+      "N_coh_bits": 0.7454,
+      "N_coh_vs_static": 2.69,
+      "N_coh_vs_isolated": 4.25,
+      "z_vs_GUE": 17.33,
+      "z_vs_RandPh": 23.25,
+      "z_N_coh_vs_GUE": 27.89,
+      "z_N_coh_vs_RandPh": 31.74,
+      "cptp": "exact"
+    },
+    "sha256_chain_revision_3": {
+      "entries": "FM-PUB-001040..FM-PUB-001081",
+      "verified": "42/42 PASS",
+      "public_ledger_total": 1081,
+      "anchored_at": {
+        "entry": "FM-PUB-001039",
+        "chain_head": "bbcdeeac3ff9980eab439863e25c37de9a69155fb87e02d3ba1d3730bd494b83"
+      },
+      "chain_head": "5f83ccce49491f0109123e20be9fe1a612cc3e7e8c2c28a504fc3f1fd5397241",
+      "author": "Federico Maya",
+      "orcid": "0009-0002-3837-7543"
+    },
+    "published_files": {
+      "RENASCENT_Q_v60_r3.pdf": {
+        "pages": 16,
+        "md5": "a25d08d4920c3712bc009a72099df970",
+        "sha256": "b071d55ef7b31c235bc8f03aaba5c3f5d38ab2838b326085e3971f517d50bcb6"
+      },
+      "RENASCENT_Q_v60_r3_Zenodo_Package.zip": {
+        "entries": 43,
+        "md5": "959808b42869be9f7b7925750f9b0add",
+        "sha256": "104c4395bed2ccf59a142fe04a53c6eb26f6946a35ee401cc9659f83d669854b"
+      }
     }
   }
 }

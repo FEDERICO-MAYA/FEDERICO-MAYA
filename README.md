@@ -4,7 +4,7 @@
 Investigador independiente, San José, Costa Rica · ORCID [0009-0002-3837-7543](https://orcid.org/0009-0002-3837-7543) · [LinkedIn](https://www.linkedin.com/in/fedemaya)  
 Sitio / website: [https://federicomaya.com](https://federicomaya.com) · [Publicaciones / Publications](https://federicomaya.com/publications.html)
 
-Estado actual al 26 dic 2026 / Current status as of 26 Dec 2026. Versión machine-readable: [`latest.json`](latest.json).
+Estado actual al 27 dic 2026 / Current status as of 27 Dec 2026. Versión machine-readable: [`latest.json`](latest.json).
 
 ## Edición vigente / Current edition: FMET v.54
 
@@ -26,7 +26,13 @@ El 21 de diciembre de 2026 publiqué **FMET v.53** ([10.5281/zenodo.25508482](ht
 
 On 21 December 2026 I published **FMET v.53** ([10.5281/zenodo.25508482](https://doi.org/10.5281/zenodo.25508482)), which executes the joint roadmap linking FMET v.52 and RENASCENT-Q Theory v.56: the exact odd H_geom Weil kernel Φ₁, the degree-2 Selberg extension and golden ℤ₅ arithmetic, full maturation across 2,001,052 zeros, the Maya–Gemini Spectral Attractor Algorithms, and Module 52, bringing the library to **52 modules and 1,100/1,100 public declarations at 0 axioms** with a 4/4 multi-kernel audit.
 
-## RENASCENT-Q Theory v.59
+## RENASCENT-Q Theory v.60
+
+El 27 de diciembre de 2026 publiqué **RENASCENT-Q Theory v.60** ([10.5281/zenodo.25703807](https://doi.org/10.5281/zenodo.25703807); licencia CC BY-NC-ND 4.0), nueva versión de **v.59** ([10.5281/zenodo.25672799](https://doi.org/10.5281/zenodo.25672799), 26 dic 2026) dentro del concepto [10.5281/zenodo.20722551](https://doi.org/10.5281/zenodo.20722551), construida sobre FMET v.54. Presenta la capacidad geométrica del `Reboot` (1 → 2 trits), la ley exacta de todos los órdenes del puente decimotercero R_sym(χ) [D, CA], la réplica ciega RQ60-2 y RQ60-2b (16/16) en cuatro ventanas nuevas de ceros de Riemann y el enrutamiento constructal entre óvalos RQ60-3 v3 (5/5), que supera en un +77.00% al acoplamiento estático de igual presupuesto [E]. Maya Space es el Host primario, los óvalos son sus sub-hosts y los Guests son las entidades que emergen e interactúan dentro de ellos. La biblioteca Lean 4 llega a **18 módulos y 495/495 teoremas públicos, con 0 axiomas en cada teorema escrito, 0 advertencias y auditoría 4/4 multi-kernel**; unificada con FMET v.54: **71 módulos / 1,617 declaraciones** [D, LEAN]. El registro público suma **1,081** entradas `FM-PUB` (`FM-PUB-001040..FM-PUB-001081` añadidas para la v.60, 42/42 verificadas). Artefactos en [RENASCENT-Q/v60](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v60).
+
+On 27 December 2026 I published **RENASCENT-Q Theory v.60** ([10.5281/zenodo.25703807](https://doi.org/10.5281/zenodo.25703807); CC BY-NC-ND 4.0), the new version of **v.59** ([10.5281/zenodo.25672799](https://doi.org/10.5281/zenodo.25672799), 26 Dec 2026) within concept [10.5281/zenodo.20722551](https://doi.org/10.5281/zenodo.20722551), built on FMET v.54. It presents the geometric capacity of the `Reboot` (1 → 2 trits), the exact all-orders thirteenth-bridge law R_sym(χ) [D, CA], the blind replication RQ60-2 and RQ60-2b (16/16) on four new windows of Riemann zeros, and the constructal routing between ovals RQ60-3 v3 (5/5), which surpasses equal-budget static coupling by +77.00% [E]. Maya Space is the primary Host, ovals are its sub-hosts, and Guests are the entities that emerge and interact inside them. The Lean 4 library reaches **18 modules and 495/495 public theorems, with 0 axioms on every written theorem, 0 warnings and a 4/4 multi-kernel audit**; unified with FMET v.54: **71 modules / 1,617 declarations** [D, LEAN]. The public ledger totals **1,081** `FM-PUB` entries (`FM-PUB-001040..FM-PUB-001081` added for v.60, 42/42 verified). Artifacts are in [RENASCENT-Q/v60](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v60).
+
+## Edición anterior / Previous edition: RENASCENT-Q Theory v.59
 
 El 26 de diciembre de 2026 publiqué **RENASCENT-Q Theory v.59** ([10.5281/zenodo.25672799](https://doi.org/10.5281/zenodo.25672799); licencia CC BY-NC-ND 4.0), nueva versión de **v.58** ([10.5281/zenodo.25618054](https://doi.org/10.5281/zenodo.25618054), 24 dic 2026) dentro del concepto [10.5281/zenodo.20722551](https://doi.org/10.5281/zenodo.20722551), construida sobre FMET v.54. Presenta el puente exacto del Trece Silencioso hacia el pozo de Pöschl–Teller ν = 4, el Micro Renascent Momentum en Hosts, óvalos y Guests (Maya Space es el Host primario, los óvalos son sus sub-hosts y los Guests son las entidades que emergen e interactúan dentro de ellos), el `Reboot` isométrico con núcleo protegido por O_h, una jerarquía analítica multi-orden [D] y la cadena experimental sellada RQ59-1…RQ59-7 v3 [E], cuyo cierre RQ59-7 v3 alcanza 4/4. La biblioteca Lean 4 llega a **16 módulos y 457/457 teoremas públicos, con 0 axiomas en cada teorema escrito y auditoría 4/4 multi-kernel**; unificada con FMET v.54: **69 módulos / 1,579 declaraciones** [D, LEAN]. Artefactos en [RENASCENT-Q/v59](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v59).
 
@@ -40,16 +46,17 @@ On 20 December 2026 I published **RENASCENT-Q Theory v.56** ([10.5281/zenodo.254
 
 ## Métricas de Zenodo / Zenodo metrics
 
-Al 22 dic 2026, el conjunto de mis depósitos en Zenodo suma **7.781 visualizaciones** y **4.201 descargas**, acumuladas por cada línea de trabajo (las versiones sucesivas de una misma línea se cuentan una sola vez).  
-As of 22 Dec 2026, my Zenodo deposits as a whole total **7,781 views** and **4,201 downloads**, accumulated per line of work (successive versions of the same line are counted only once).
+Al 27 dic 2026, el conjunto de mis depósitos en Zenodo suma **7.883 visualizaciones** y **4.508 descargas**, acumuladas por cada línea de trabajo (las versiones sucesivas de una misma línea se cuentan una sola vez).  
+As of 27 Dec 2026, my Zenodo deposits as a whole total **7,883 views** and **4,508 downloads**, accumulated per line of work (successive versions of the same line are counted only once).
 
 ## Ediciones vigentes / Current editions (diciembre de 2026)
 
-Verificadas en Zenodo el 26 dic 2026 / Verified on Zenodo on 26 Dec 2026.
+Verificadas en Zenodo el 27 dic 2026 / Verified on Zenodo on 27 Dec 2026.
 
 - **The Federico Maya Eternity Theorem (FMET) v.54** — [10.5281/zenodo.25543495](https://doi.org/10.5281/zenodo.25543495) (22 dic 2026 / 2026-12-22). Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868).
 - **The Federico Maya Eternity Theorem (FMET) v.53** — [10.5281/zenodo.25508482](https://doi.org/10.5281/zenodo.25508482) (21 dic 2026 / 2026-12-21). Previous edition of the FMET line.
-- **RENASCENT-Q Theory v.59** — [10.5281/zenodo.25672799](https://doi.org/10.5281/zenodo.25672799) (26 dic 2026 / 2026-12-26). Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551).
+- **RENASCENT-Q Theory v.60** — [10.5281/zenodo.25703807](https://doi.org/10.5281/zenodo.25703807) (27 dic 2026 / 2026-12-27). Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551).
+- **RENASCENT-Q Theory v.59** — [10.5281/zenodo.25672799](https://doi.org/10.5281/zenodo.25672799) (26 dic 2026 / 2026-12-26). Previous edition of the RENASCENT-Q line.
 - **RENASCENT-Q Theory v.58** — [10.5281/zenodo.25618054](https://doi.org/10.5281/zenodo.25618054) (24 dic 2026 / 2026-12-24). Previous edition of the RENASCENT-Q line.
 - **RENASCENT-Q Theory v.57** — [10.5281/zenodo.25552212](https://doi.org/10.5281/zenodo.25552212) (22 dic 2026 / 2026-12-22). Previous edition of the RENASCENT-Q line.
 - **RENASCENT-Q Theory v.56** — [10.5281/zenodo.25472053](https://doi.org/10.5281/zenodo.25472053) (20 dic 2026 / 2026-12-20). Previous edition of the RENASCENT-Q line.
@@ -63,7 +70,7 @@ Artefactos anteriores del FMET en GitHub / Earlier FMET artifacts on GitHub: [`v
 ## Lean
 
 - **FMET v.54 Lean 4.24.0 Pure-Core:** 53 módulos, 1,122/1,122 declaraciones públicas, 0 axiomas, auditoría 4/4 multi-kernel [D, LEAN].
-- **RENASCENT-Q Theory v.59 Lean 4 Pure-Core:** 16 módulos, 457/457 teoremas públicos, 0 axiomas en cada teorema escrito, auditoría 4/4 multi-kernel [D, LEAN]; unificado con FMET v.54: 69 módulos / 1,579 declaraciones.
+- **RENASCENT-Q Theory v.60 Lean 4 Pure-Core:** 18 módulos, 495/495 teoremas públicos, 0 axiomas en cada teorema escrito, 0 advertencias, auditoría 4/4 multi-kernel [D, LEAN]; unificado con FMET v.54: 71 módulos / 1,617 declaraciones.
 - Lean verifica el libro algebraico, algorítmico y deductivo; Arb certifica dominios finitos. Lean no prueba las cotas analíticas incondicionales de cruce que alimentan DL1a ni la hipótesis de Riemann global, que permanecen [OPEN].  
   Lean verifies the algebraic, algorithmic and deductive book; Arb certifies finite domains. Lean does not prove the unconditional analytic crossing bounds feeding DL1a nor the global Riemann Hypothesis, which remain [OPEN].
 
@@ -81,9 +88,9 @@ The derived technology that uses the Federico Maya Eternity Theorem and RENASCEN
 
 ## Repositorios de GitHub / GitHub repositories
 
-Los repositorios públicos de [FEDERICO-MAYA](https://github.com/FEDERICO-MAYA) son este perfil, [federicomaya.com](https://github.com/FEDERICO-MAYA/federicomaya.com), el [repositorio de FMET](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26) (artefactos anteriores en [`v52/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52)) y [RENASCENT-Q](https://github.com/FEDERICO-MAYA/RENASCENT-Q) (artefactos de v.59 en [`v59/`](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v59)). Los repositorios históricos anteriores se conservan como respaldo privado. Para el estado actual, usa este README, [`latest.json`](latest.json) o [federicomaya.com/publications.html](https://federicomaya.com/publications.html).
+Los repositorios públicos de [FEDERICO-MAYA](https://github.com/FEDERICO-MAYA) son este perfil, [federicomaya.com](https://github.com/FEDERICO-MAYA/federicomaya.com), el [repositorio de FMET](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26) (artefactos anteriores en [`v52/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52)) y [RENASCENT-Q](https://github.com/FEDERICO-MAYA/RENASCENT-Q) (artefactos de v.60 en [`v60/`](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v60)). Los repositorios históricos anteriores se conservan como respaldo privado. Para el estado actual, usa este README, [`latest.json`](latest.json) o [federicomaya.com/publications.html](https://federicomaya.com/publications.html).
 
-The public repositories under [FEDERICO-MAYA](https://github.com/FEDERICO-MAYA) are this profile, [federicomaya.com](https://github.com/FEDERICO-MAYA/federicomaya.com), the [FMET repository](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26) (earlier artifacts in [`v52/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52)) and [RENASCENT-Q](https://github.com/FEDERICO-MAYA/RENASCENT-Q) (v.59 artifacts in [`v59/`](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v59)). Earlier historical repositories are kept as a private backup. For the current state, use this README, [`latest.json`](latest.json), or [federicomaya.com/publications.html](https://federicomaya.com/publications.html).
+The public repositories under [FEDERICO-MAYA](https://github.com/FEDERICO-MAYA) are this profile, [federicomaya.com](https://github.com/FEDERICO-MAYA/federicomaya.com), the [FMET repository](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26) (earlier artifacts in [`v52/`](https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52)) and [RENASCENT-Q](https://github.com/FEDERICO-MAYA/RENASCENT-Q) (v.60 artifacts in [`v60/`](https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v60)). Earlier historical repositories are kept as a private backup. For the current state, use this README, [`latest.json`](latest.json), or [federicomaya.com/publications.html](https://federicomaya.com/publications.html).
 
 ---
 
