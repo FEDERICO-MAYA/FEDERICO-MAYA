@@ -1,8 +1,8 @@
 {
   "schema": "federico-maya-current-publications/v1",
-  "as_of": "2026-12-27",
-  "as_of_label_es": "27 dic 2026",
-  "as_of_label_en": "27 Dec 2026",
+  "as_of": "2026-12-29",
+  "as_of_label_es": "29 dic 2026",
+  "as_of_label_en": "29 Dec 2026",
   "author": "Federico Maya, Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)",
   "name": "Federico Maya",
   "orcid": "0009-0002-3837-7543",
@@ -29,13 +29,13 @@
       "role": "Previous edition of the FMET line; new version of FMET v.52 (10.5281/zenodo.25467071). 52 Lean 4.24.0 modules, 1,100/1,100 public declarations at 0 axioms."
     },
     {
-      "short_title": "RENASCENT-Q Theory v.60",
-      "doi": "10.5281/zenodo.25703807",
-      "url": "https://doi.org/10.5281/zenodo.25703807",
-      "date": "2026-12-27",
-      "date_es": "27 dic 2026",
+      "short_title": "RENASCENT-Q Theory v.61",
+      "doi": "10.5281/zenodo.25704106",
+      "url": "https://doi.org/10.5281/zenodo.25704106",
+      "date": "2026-12-29",
+      "date_es": "29 dic 2026",
       "license": "CC-BY-NC-ND-4.0",
-      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.59 (10.5281/zenodo.25672799). 18 Lean 4 modules, 495/495 public theorems, 0 axioms on every written theorem, 0 warnings, 4/4 multi-kernel audit; unified with FMET v.54: 71 modules / 1,617 declarations."
+      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.60 (10.5281/zenodo.25703807). 2 new self-contained Lean 4.24.0 modules (20/20 main theorems, 0 imports, 0 axioms, 0 sorry, verified with Lean 4.24.0); cumulative RENASCENT-Q: 20 modules / 515 theorems (18 modules / 495 theorems 4/4 multi-kernel in v.60 + 2 modules / 20 theorems Lean 4.24.0 in v.61); unified with FMET v.54: 73 modules / 1,637 declarations."
     },
     {
       "short_title": "RENASCENT-Q Theory v.55 Extension",
@@ -122,6 +122,31 @@
         "modules": 71,
         "public_declarations": 1617
       },
+      "tag": "[D, LEAN]",
+      "status": "previous edition"
+    },
+    "RENASCENT_Q_v61_Lean4_PureCore": {
+      "lean_version": "4.24.0",
+      "new_modules_count": 2,
+      "new_main_theorems": 20,
+      "imports": 0,
+      "axioms": 0,
+      "sorry": 0,
+      "audit_scope": "Lean 4.24.0 only (self-contained modules; not 4/4 multi-kernel)",
+      "new_modules": {
+        "selection_retention": "RQ61SelectionRetentionCore_r2.lean (10/10 main theorems)",
+        "dual_plane": "RQ61MayaGeminiDualPlane.lean (10/10 main theorems + 4 internal helper lemmas)"
+      },
+      "cumulative_renascent_q": {
+        "modules": 20,
+        "public_theorems": 515,
+        "note": "18 modules / 495 theorems verified 4/4 multi-kernel in v.60 + 2 self-contained modules / 20 main theorems verified in Lean 4.24.0 in v.61"
+      },
+      "unified_with_fmet_v54": {
+        "modules": 73,
+        "public_declarations": 1637,
+        "note": "53 FMET v.54 modules + 18 RENASCENT-Q v.60 modules verified 4/4 multi-kernel + 2 RENASCENT-Q v.61 modules verified in Lean 4.24.0"
+      },
       "tag": "[D, LEAN]"
     }
   },
@@ -141,9 +166,14 @@
   "this_repository": {
     "github": "https://github.com/FEDERICO-MAYA/FEDERICO-MAYA",
     "status": "profile",
-    "note": "GitHub profile repository. Official current editions are on Zenodo and https://federicomaya.com/publications.html. FMET v.51 artifacts are in https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51 and https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.51. Earlier historical repositories are kept as a private backup."
+    "note": "GitHub profile repository. Official current editions are on Zenodo and https://federicomaya.com/publications.html. FMET v.52 artifacts are in https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52 and RENASCENT-Q v.61 artifacts are in https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v61."
   },
   "previous_editions": [
+    {
+      "short_title": "RENASCENT-Q Theory v.60",
+      "doi": "10.5281/zenodo.25703807",
+      "date": "2026-12-27"
+    },
     {
       "short_title": "RENASCENT-Q Theory v.59",
       "doi": "10.5281/zenodo.25672799",
@@ -332,6 +362,73 @@
         "entries": 43,
         "md5": "959808b42869be9f7b7925750f9b0add",
         "sha256": "104c4395bed2ccf59a142fe04a53c6eb26f6946a35ee401cc9659f83d669854b"
+      }
+    }
+  },
+  "key_results_renascent_q_v61": {
+    "doi": "10.5281/zenodo.25704106",
+    "date": "2026-12-29",
+    "new_version_of": "10.5281/zenodo.25703807",
+    "concept_doi": "10.5281/zenodo.20722551",
+    "github_artifacts": "https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v61",
+    "ontology": {
+      "primary_host": "Maya Space (contains without executing)",
+      "sub_hosts": "Ovals (local subspaces)",
+      "guests": "Entities that emerge and interact inside a Host or sub-host"
+    },
+    "maya_gemini_algorithms": {
+      "tag": "[D] [E]",
+      "debye_waller_attenuation": "alpha(t) = sinc(t * eps)",
+      "mg_nsfa_W2": {
+        "window": "n = 1,980,001..1,995,000, Q_exact = 179,121, 0 free parameters",
+        "rmse_sigma2": 0.00122,
+        "factor_vs_gue_sigma2": "124.8x lower than GUE(inf) (0.15216)",
+        "rmse_delta3": 0.00097,
+        "factor_vs_gue_delta3": "12.9x lower than GUE(inf) (0.01254)",
+        "original_seal": "FM-PUB-000689 (FMET v.51)"
+      },
+      "algorithm_I_benchmark": {
+        "mae_n101_300": "2.49e-9",
+        "mae_n5e5": "1.35e-8",
+        "mae_n2e6": "3.05e-8",
+        "original_seal": "FM-PUB-000911 (FMET v.53)"
+      },
+      "algorithm_II": "Non-compensable multiplicative prime-power discriminator: any single prime-power contaminant forces C_k <= 1/2 < 3/4"
+    },
+    "dual_plane_delimitation": {
+      "tag": "[D] [E] [A] [P]",
+      "frobenius_gap_ceiling": "Delta_lambda_tilde(D, r) = sqrt(D / (r * (D - r))) (4/sqrt(15) = 1.032796 for r=1, D=16)",
+      "rq61_9_resolution": "Scattering-channel sign interference V_diag = 2*J_mis + J_scatt*<v1|S_HOP|v1>; GUE #27 (0.4933, 2.09x smaller) and GUE #15 (0.6225, 1.66x smaller); symmetrizing {+S_HOP, -S_HOP} gives 24/24 real-zero wins; original C8 recorded as not met (22/24)",
+      "structural_thesis_en": "A 1D topology is functional only for static digital data; it is insufficient to couple or verify dynamic, interdependent homeostatic systems with non-identical transversal implication.",
+      "structural_thesis_es": "Una topología 1D solo es funcional para datos digitales estáticos; resulta insuficiente para acoplar o verificar sistemas homeostásicos dinámicos e interdependientes con implicación transversal no idéntica.",
+      "rivals": "Uniform projector Rival S1 (S_MG-II = 0.00241) and continuous harmonic comb 2*pi/ln(2) (S_MG-II = 0.0) both saturate the 1D gap ceiling; 2D dual plane separates them from real zeros"
+    },
+    "delayed_selection_retention_and_closures": {
+      "selection_retention_64d": "Reproducible 64D operational model of the v.53 selection-retention-attention sequence",
+      "v58_poschl_teller_closure": "alpha(tau) = b^3 * b_ddot / (4 * rho^2); bound-state infidelity ~1e-4 along the v.56 radion trajectory"
+    },
+    "sha256_chain": {
+      "entries": "FM-PUB-001082..FM-PUB-001125",
+      "verified": "44/44 PASS",
+      "public_ledger_total": 1125,
+      "anchored_at": {
+        "entry": "FM-PUB-001081",
+        "chain_head": "5f83ccce49491f0109123e20be9fe1a612cc3e7e8c2c28a504fc3f1fd5397241"
+      },
+      "chain_head": "9d11803a9f091106ab01593a8e44b54bc2e41e6101b92e553ef5725984dd7f3c",
+      "author": "Federico Maya",
+      "orcid": "0009-0002-3837-7543"
+    },
+    "published_files": {
+      "RENASCENT_Q_v61.pdf": {
+        "pages": 12,
+        "md5": "9517ef2b03e34855f4f62e586317d728",
+        "sha256": "7c24f7bc3d2bc8c24fa189fc2a3fdb07761f3e4b99d0fa08b1d755914e179d01"
+      },
+      "RENASCENT_Q_v61_Zenodo_Package.zip": {
+        "entries": 45,
+        "md5": "a4504cb2ad02d7e3ec66e85e4919bb12",
+        "sha256": "587fa496469a7d8399bdd6307b908307bde5659125317da9e50407a092999297"
       }
     }
   }
