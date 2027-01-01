@@ -1,8 +1,8 @@
 {
   "schema": "federico-maya-current-publications/v1",
-  "as_of": "2026-12-29",
-  "as_of_label_es": "29 dic 2026",
-  "as_of_label_en": "29 Dec 2026",
+  "as_of": "2026-12-31",
+  "as_of_label_es": "31 dic 2026",
+  "as_of_label_en": "31 Dec 2026",
   "author": "Federico Maya, Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)",
   "name": "Federico Maya",
   "orcid": "0009-0002-3837-7543",
@@ -29,13 +29,13 @@
       "role": "Previous edition of the FMET line; new version of FMET v.52 (10.5281/zenodo.25467071). 52 Lean 4.24.0 modules, 1,100/1,100 public declarations at 0 axioms."
     },
     {
-      "short_title": "RENASCENT-Q Theory v.61",
-      "doi": "10.5281/zenodo.25704106",
-      "url": "https://doi.org/10.5281/zenodo.25704106",
-      "date": "2026-12-29",
-      "date_es": "29 dic 2026",
+      "short_title": "RENASCENT-Q Theory v.62",
+      "doi": "10.5281/zenodo.25853836",
+      "url": "https://doi.org/10.5281/zenodo.25853836",
+      "date": "2026-12-31",
+      "date_es": "31 dic 2026",
       "license": "CC-BY-NC-ND-4.0",
-      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.60 (10.5281/zenodo.25703807). 2 new self-contained Lean 4.24.0 modules (20/20 main theorems, 0 imports, 0 axioms, 0 sorry, verified with Lean 4.24.0); cumulative RENASCENT-Q: 20 modules / 515 theorems (18 modules / 495 theorems 4/4 multi-kernel in v.60 + 2 modules / 20 theorems Lean 4.24.0 in v.61); unified with FMET v.54: 73 modules / 1,637 declarations."
+      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.61 (10.5281/zenodo.25704106). Release r4. Lean 4.24.0: 18 default modules, 508/508 public theorems, 0 axioms, 0 sorry, 0 native_decide (verified with Lean 4.24.0). Earlier editions through RENASCENT-Q v.61: 20 modules / 515 theorems."
     },
     {
       "short_title": "RENASCENT-Q Theory v.55 Extension",
@@ -147,6 +147,39 @@
         "public_declarations": 1637,
         "note": "53 FMET v.54 modules + 18 RENASCENT-Q v.60 modules verified 4/4 multi-kernel + 2 RENASCENT-Q v.61 modules verified in Lean 4.24.0"
       },
+      "tag": "[D, LEAN]",
+      "status": "previous edition"
+    },
+    "RENASCENT_Q_v62_Lean4_PureCore": {
+      "lean_version": "4.24.0",
+      "project": "v62/lean/lake_v62_r5",
+      "lake_version": "0.9.0",
+      "default_modules_count": 18,
+      "public_theorems": 508,
+      "axioms": 0,
+      "sorry": 0,
+      "native_decide": 0,
+      "audit_scope": "Lean 4.24.0 only",
+      "default_modules": [
+        "RQ62MicroscopicClosures",
+        "RQ62ParityAndChannels",
+        "RQ62PhotonStatistics",
+        "RQ62PostTailCoherence",
+        "RQ62MultiOvalTail",
+        "RQ62NonMarkovMemory",
+        "RQ62ExactExtensions",
+        "RQ62GapClosures",
+        "RQ62BandEdgeClosure",
+        "RQ62M2TailsAudit",
+        "RQ62MayaGeminiAudit",
+        "RQ62ExactRatKernelPublic",
+        "RQ62MayaGeminiAuditQ",
+        "RQ62M2TailsAuditQ",
+        "RQ62ExactRatKernelNat",
+        "RQ62MayaGeminiAuditN",
+        "RQ62RatExtensions",
+        "RQ62UnifiedPatterns"
+      ],
       "tag": "[D, LEAN]"
     }
   },
@@ -166,9 +199,14 @@
   "this_repository": {
     "github": "https://github.com/FEDERICO-MAYA/FEDERICO-MAYA",
     "status": "profile",
-    "note": "GitHub profile repository. Official current editions are on Zenodo and https://federicomaya.com/publications.html. FMET v.52 artifacts are in https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52 and RENASCENT-Q v.61 artifacts are in https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v61."
+    "note": "GitHub profile repository. Official current editions are on Zenodo and https://federicomaya.com/publications.html. FMET v.52 artifacts are in https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52 and RENASCENT-Q v.62 artifacts are in https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v62."
   },
   "previous_editions": [
+    {
+      "short_title": "RENASCENT-Q Theory v.61",
+      "doi": "10.5281/zenodo.25704106",
+      "date": "2026-12-29"
+    },
     {
       "short_title": "RENASCENT-Q Theory v.60",
       "doi": "10.5281/zenodo.25703807",
@@ -429,6 +467,91 @@
         "entries": 45,
         "md5": "a4504cb2ad02d7e3ec66e85e4919bb12",
         "sha256": "587fa496469a7d8399bdd6307b908307bde5659125317da9e50407a092999297"
+      }
+    }
+  },
+  "key_results_renascent_q_v62": {
+    "doi": "10.5281/zenodo.25853836",
+    "date": "2026-12-31",
+    "release": "r4",
+    "title": "RENASCENT-Q Theory v.62 (r4): Microscopic and Band-Edge Closures, Non-Markovian Asymptotic Tails, Integrated Maya–Gemini A100 Verification, and 508 Zero-Axiom Lean 4 Theorems",
+    "new_version_of": "10.5281/zenodo.25704106",
+    "concept_doi": "10.5281/zenodo.20722551",
+    "github_artifacts": "https://github.com/FEDERICO-MAYA/RENASCENT-Q/tree/main/v62",
+    "ontology": {
+      "primary_host": "Maya Space (contains without executing)",
+      "sub_hosts": "Ovals (local subspaces)",
+      "guests": "Entities that emerge and interact inside a Host or sub-host"
+    },
+    "microscopic_closures": {
+      "tag": "[D, LEAN] [D, CA]",
+      "algorithm_I": "v.61 strip-jump anomaly resolved as single adjacent chunk-seam label inversions",
+      "isometric_reboot": "f = 3 export capacity factor under explicit bright-mode scaling",
+      "12d_two_modulus_sector": "4/4 PASS"
+    },
+    "m2_band_edge_and_asymptotic_tails": {
+      "tag": "[D, CA]",
+      "criteria": "30/30 PASS",
+      "device": "NVIDIA A100",
+      "runtime_seconds": 28.8,
+      "canonical_sha256": "ce86abf5d715989a2006df10dadc5f72407b5f0a8ea3fe9cb60e7dd00bc6f0c6",
+      "s1_log_coefficients": [
+        "-4/37",
+        "-4/7"
+      ],
+      "s2_watson_constants": [
+        "-89/37",
+        "-29/7"
+      ]
+    },
+    "maya_gemini_integrated_suite": {
+      "tag": "[D, CA]",
+      "criteria": "24/24 PASS",
+      "device": "NVIDIA A100",
+      "runtime_seconds": 782.9,
+      "canonical_sha256": "30861dbc6d19f94f89776f24fa836f041a86a2226a4fa3f64a458fa2ea8d2ae8"
+    },
+    "falsifiable_predictions": {
+      "tag": "[C]",
+      "count": 6,
+      "horizon": "2027–2030"
+    },
+    "sha256_chain": {
+      "revision": "r10",
+      "entries": "FM-PUB-001126..FM-PUB-001435",
+      "verified": "310/310 links",
+      "anchored_at": {
+        "entry": "FM-PUB-001125",
+        "chain_head": "9d11803a9f091106ab01593a8e44b54bc2e41e6101b92e553ef5725984dd7f3c"
+      },
+      "chain_head_entry": "FM-PUB-001435",
+      "chain_head": "2d3fdbfc9055c1d1f490fd5aed5424cabffab37b8a6af6da8aa9d1e0e67b8250",
+      "outer_archive_seal": {
+        "entry": "FM-PUB-001436",
+        "chain_head": "2fe3441c3cc60636444bf1f0f5994e318febe032329c3511acc8a57ed5f26251"
+      },
+      "author": "Federico Maya",
+      "orcid": "0009-0002-3837-7543"
+    },
+    "published_files": {
+      "RENASCENT_Q_v62_r4.pdf": {
+        "pages": 22,
+        "md5": "c5f1a5e78ab194409d1d7b2a7d62be84",
+        "sha256": "343248ecdaedcdcbc58760b8604c10094ca3e605458a8b06606fc069cc640667",
+        "fm_pub": "FM-PUB-001434",
+        "distribution": "Zenodo only",
+        "url": "https://zenodo.org/records/25853836/files/RENASCENT_Q_v62_r4.pdf"
+      },
+      "RENASCENT_Q_v62_r4.tex": {
+        "sha256": "685557bb19bc16280f7d0f36067253f07a4318f73a5ebc6644a766c65f49dcc8",
+        "fm_pub": "FM-PUB-001435",
+        "distribution": "Zenodo only, inside RENASCENT_Q_v62_Zenodo_package_r4.zip",
+        "url": "https://doi.org/10.5281/zenodo.25853836"
+      },
+      "RENASCENT_Q_v62_Zenodo_package_r4.zip": {
+        "entries": 185,
+        "md5": "f1fb6b6d5559401abf1ebe7072d5344b",
+        "sha256": "89fac27e8acca572626d11770296d8f73799471d541bc0f6cabb1db946f3d207"
       }
     }
   }
